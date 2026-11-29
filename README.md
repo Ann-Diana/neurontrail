@@ -1,65 +1,69 @@
-# NeuronTrail · Fragile Fracht
+<img src="bilder/icon.svg" alt="NeuronTrail icon: a small neural network whose lines form an N and a T" width="96">
 
-**Ein Mitmachlabor, in dem du ein echtes, trainiertes neuronales Netz veränderst und siehst, was passiert.**
+# NeuronTrail · Fragile Cargo
 
-### ▶ Ausprobieren: [neurontrail.app](https://neurontrail.app)
+**English** · [Deutsch](README.de.md)
 
-Im Browser, ohne Anmeldung und ohne Vorwissen. Funktioniert auch auf dem Handy.
+**A hands-on lab where you change a real, trained neural network and see what happens.**
 
-[![Titelbild: zwei Fahrzeuge mit schaukelnder Ladung auf einer leuchtenden Strecke](bilder/titelbild.png)](https://neurontrail.app)
+### ▶ Try it: [neurontrail.app/en](https://neurontrail.app/en/)
 
----
+In your browser, no sign-up and no prior knowledge needed. Works on phones too. Also available in [German](https://neurontrail.app/).
 
-## Worum es geht
-
-Ein kleines neuronales Netz steuert ein Fahrzeug, an dem eine Ladung schaukelt. Auf der Strecke „Schwingende Ladung“ gibt das Netz zu früh Gas, und nach 0,8 Sekunden kippt die Ladung.
-
-**Deine Aufgabe:** Verändere eine einzige Zahl im Netz, damit die Ladung heil im Ziel ankommt.
-
-Zwei Fahrzeuge fahren nebeneinander: Blau mit dem Original, Gold mit deiner Änderung. Nach jedem Test erklärt das Labor in wenigen Schritten, *warum* die Fahrt so verlaufen ist. Es nennt dafür die echten Zahlen aus dem Netz.
-
-[![Die Startansicht mit Aufgaben und Fahrbahn](bilder/start.png)](https://neurontrail.app)
-
-## Kein ausgedachtes Spiel
-
-Hinter dem Labor steht ein echtes, vorab trainiertes Netz:
-
-- **7 Sensoren → 8 Neuronen → 3 Aktionen** (Bremsen, Rollen, Gas geben)
-- **91 gelernte Zahlen**: 80 Gewichte und 11 Bias-Werte. Sie entscheiden zehnmal pro Sekunde, was das Fahrzeug tut.
-- **1.400 Lernschritte** Training: Das Netz hat gelernt, einen regelbasierten Fahrer nachzumachen. Das Training dauerte 1,3 Sekunden.
-- **Jede Testfahrt wird neu berechnet.** Der Server rechnet beide Fahrten Schritt für Schritt mit dem Netz, nichts davon ist eine vorbereitete Animation.
-
-Im Netzbild kannst du jeden Sensor, jedes Neuron und jede Aktion antippen. Ein Steckbrief zeigt dann, worauf ein Neuron reagiert, wo es gerade steht und wofür es stimmt.
-
-![Netzbild mit allen Verbindungen, daneben Steckbrief und Regler für die gewählte Verbindung](bilder/netz-und-steckbrief.png)
-
-## Warum hat das (nicht) geklappt?
-
-Nach jedem Test steht oben, was passiert ist, und darunter, warum: Schritt für Schritt mit den echten Werten aus dem Netz. Zwei Diagramme zeigen dazu den Vorsprung von „Gas geben“ und die Neigung der Ladung.
-
-![Ergebnis eines Versuchs: „Noch nicht – aber besser“, mit Begründung in vier Schritten](bilder/versuch-mit-begruendung.png)
-
-## Aufgaben
-
-1. **Rette die Ladung.** Eine einzige Zahl ändern, damit die Ladung ankommt. Drei Tipps helfen, wenn du nicht weiterkommst.
-2. **Hält deine Lösung?** Dieselbe Änderung auf vier fast gleichen Starts. Eine Lösung für einen einzigen Start ist noch keine gute Lösung.
-
-★ **Zum Vergleich:** eine Fahrt, die von Anfang an gelingt.
-
-Mit dem Schalter „Mit Details“ öffnet sich zusätzlich eine Lupe für einzelne Rechenschritte.
-
-## Was das Labor zeigt – und was nicht
-
-Es zeigt, wie eine einzelne Zahl die Entscheidungen eines kleinen Netzes verändert, und auch, wo eine einzelne Zahl nicht mehr reicht. Ein Beispiel dafür findest du unter „Fragen zum Labor“. Es zeigt nicht, dass sich ein Netz selbst verbessert. Die Fahrten sind vereinfachte Simulationen und lassen sich nicht auf echte Fahrzeuge übertragen.
-
-## Datenschutz
-
-Keine Anmeldung, kein Tracking, keine eigenen Cookies. Dein Fortschritt bleibt in deinem Browser. Einzelheiten stehen in der [Datenschutzerklärung](https://neurontrail.app/datenschutz).
-
-## Rückmeldungen
-
-Hast du eine Idee, eine Frage oder einen Fehler gefunden? Eröffne hier ein [Issue](../../issues) oder schreib an [neurontrail@outlook.de](mailto:neurontrail@outlook.de).
+[![Title image: two vehicles with a swinging load on a glowing track](bilder/title-en.png)](https://neurontrail.app/en/)
 
 ---
 
-© 2026 Annette-D. Majchrowicz · [Impressum](https://neurontrail.app/impressum) · [Datenschutz](https://neurontrail.app/datenschutz)
+## What it is about
+
+A small neural network drives a vehicle with a swinging load. On the track “Swinging load” the network accelerates too early, and after 0.8 seconds the load tips over.
+
+**Your task:** change a single number in the network so that the load arrives intact in the goal.
+
+Two vehicles drive side by side: blue with the original, gold with your change. After every test, the lab explains in a few steps *why* the drive went the way it did – using the actual numbers from the network.
+
+[![The start view with tasks and track](bilder/start-en.png)](https://neurontrail.app/en/)
+
+## Not a made-up game
+
+Behind the lab is a real network, trained beforehand:
+
+- **7 sensors → 8 neurons → 3 actions** (brake, coast, accelerate)
+- **91 learned numbers** – 80 weights and 11 bias values. They decide ten times per second what the vehicle does.
+- **1,400 training steps** – the network learned to imitate a rule-based driver. Training took 1.3 seconds.
+- **Every test drive is computed afresh.** The server calculates both drives step by step with the network – none of it is a pre-made animation.
+
+In the network you can tap any sensor, neuron or action. A profile then shows what a neuron reacts to, where it stands right now and what it votes for.
+
+![The network with all its connections, next to it the profile and the slider for the selected connection](bilder/network-and-profile-en.png)
+
+## Why did it (not) work?
+
+After every test you see what happened at the top and why underneath – step by step, with the real values from the network. Two charts show the lead of “Accelerate” and the tilt of the load.
+
+![Result of an attempt: “Not yet – but better”, with an explanation in four steps](bilder/attempt-with-explanation-en.png)
+
+## Tasks
+
+1. **Save the load.** Change a single number so that the load arrives. Three tips help if you get stuck.
+2. **Does your solution hold?** The same change on four almost identical starts. A solution for just one start is not yet a good solution.
+
+★ **For comparison:** a drive that succeeds from the start.
+
+The “With details” switch also opens a magnifier for individual calculation steps.
+
+## What the lab shows – and what it doesn't
+
+It shows how a single number changes the decisions of a small network, and also where a single number is no longer enough – you will find an example under “Questions about the lab”. It does not show that a network improves itself. The drives are simplified simulations and cannot be transferred to real vehicles.
+
+## Privacy
+
+No sign-up, no tracking, no cookies of its own. Your progress stays in your browser. Details are in the [privacy statement](https://neurontrail.app/en/privacy).
+
+## Feedback
+
+Have an idea, a question or found a bug? Open an [issue](../../issues) here or write to [neurontrail@outlook.de](mailto:neurontrail@outlook.de).
+
+---
+
+© 2026 Annette-D. Majchrowicz · [Legal notice](https://neurontrail.app/en/legal-notice) · [Privacy](https://neurontrail.app/en/privacy)
