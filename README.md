@@ -1,7 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="bilder/logo-dark.svg">
-  <img src="bilder/logo-light.svg" alt="NeuronTrail" height="80">
-</picture>
+<p><img src="bilder/logo.svg" alt="NeuronTrail" height="80"></p>
 
 **English** · [Deutsch](README.de.md)
 
