@@ -1,6 +1,7 @@
-<img src="bilder/icon.svg" alt="NeuronTrail icon: a small neural network whose lines form an N and a T" width="96">
-
-# NeuronTrail · Fragile Cargo
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="bilder/logo-dark.svg">
+  <img src="bilder/logo-light.svg" alt="NeuronTrail" height="80">
+</picture>
 
 **English** · [Deutsch](README.de.md)
 

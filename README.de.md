@@ -1,6 +1,7 @@
-<img src="bilder/icon.svg" alt="NeuronTrail-Icon: ein kleines neuronales Netz, dessen Linien N und T bilden" width="96">
-
-# NeuronTrail · Fragile Fracht
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="bilder/logo-dark.svg">
+  <img src="bilder/logo-light.svg" alt="NeuronTrail" height="80">
+</picture>
 
 [English](README.md) · **Deutsch**
 
